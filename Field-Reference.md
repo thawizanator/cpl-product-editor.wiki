@@ -278,4 +278,4 @@ The smallest `products.json` that will load correctly:
 - **[Getting Started](Getting-Started)** — loading files, navigation, saving
 - **[TSV / Google Sheets Workflow](TSV-Google-Sheets-Workflow)** — editing products in a spreadsheet
 - **[3D Box Visualizer](3D-Box-Visualizer)** — visually positioning products in the delivery box
-- **[Troubleshooting](Troubleshooting)** — common issues and fixes
+- **[Troubleshooting](Troubleshooting-&-FAQ)** — common issues and fixes
