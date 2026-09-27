@@ -144,4 +144,4 @@ Starting a new file (**🆕 New File**) while one is already open works the same
 - **[Field Reference](Field-Reference)** — every field in the `products.json` schema explained, with valid values and examples
 - **[TSV / Google Sheets Workflow](TSV-Google-Sheets-Workflow)** — how to use the Config Converter to edit your products in a spreadsheet
 - **[3D Box Visualizer](3D-Box-Visualizer)** — how to use the positioning tool for `GridLayoutInBox`
-- **[Troubleshooting](Troubleshooting)** — common issues and how to fix them
+- **[Troubleshooting](Troubleshooting-&-FAQ)** — common issues and how to fix them
