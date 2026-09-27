@@ -187,4 +187,4 @@ If your TSV data contains a `ProductDisplayType`, `Category`, or `GridLayoutInBo
 - **[Getting Started](Getting-Started)** — opening files, the editor interface, saving
 - **[Field Reference](Field-Reference)** — every field explained, with valid values and examples
 - **[3D Box Visualizer](3D-Box-Visualizer)** — setting up `GridLayoutInBox` visually
-- **[Troubleshooting](Troubleshooting)** — common issues and fixes
+- **[Troubleshooting](Troubleshooting-&-FAQ)** — common issues and fixes
