@@ -49,7 +49,7 @@ That's it. Full details in the **[Getting Started](Getting-Started)** page.
 | **[Field Reference](Field-Reference)** | Every `products.json` field — type, default, valid values, and what it does |
 | **[TSV / Google Sheets Workflow](TSV-Google-Sheets-Workflow)** | Using the Config Converter to edit products in a spreadsheet |
 | **[3D Box Visualizer](3D-Box-Visualizer)** | Visually positioning products inside delivery boxes |
-| **[Troubleshooting](Troubleshooting)** | Common issues, browser compatibility, and fixes |
+| **[Troubleshooting](Troubleshooting-&-FAQ)** | Common issues, browser compatibility, and fixes |
 
 ---
 
