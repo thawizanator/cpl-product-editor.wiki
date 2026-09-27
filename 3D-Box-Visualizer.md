@@ -239,4 +239,4 @@ Click **✕ Cancel** to close without saving any changes.
 
 - **[Field Reference — Grid Layout Fields](Field-Reference#grid-layout-fields)** — full documentation of every `GridLayoutInBox` field
 - **[Getting Started](Getting-Started)** — loading files, navigation, saving
-- **[Troubleshooting](Troubleshooting)** — common issues and fixes
+- **[Troubleshooting](Troubleshooting-&-FAQ)** — common issues and fixes
