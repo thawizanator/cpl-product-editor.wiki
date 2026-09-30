@@ -86,7 +86,7 @@ Use this when you want to design a whole new set of products in a spreadsheet be
 
 ### Step 1 — Get the header row
 
-Download the latest TSV header file from the repository (see [Releases](../../releases)) or copy it from below. This gives you a blank spreadsheet template with all the correct column names in the right order.
+Download the latest TSV header file from the repository (see [Releases](https://github.com/thawizanator/cpl-product-editor/releases)) or copy it from below. This gives you a blank spreadsheet template with all the correct column names in the right order.
 
 Paste it into row 1 of a new Google Sheet.
 
