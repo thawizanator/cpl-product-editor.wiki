@@ -63,4 +63,4 @@ Licensed under the **Apache License 2.0** — you're free to use, modify, and re
 
 ---
 
-> **Found a bug or have a suggestion?** Open an issue on the [GitHub repository](../../issues). Pull requests are also welcome.
+> **Found a bug or have a suggestion?** Open an issue on the [GitHub repository](https://github.com/thawizanator/cpl-product-editor/issues). Pull requests are also welcome.
