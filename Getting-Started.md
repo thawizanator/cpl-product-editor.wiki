@@ -25,7 +25,7 @@ The editor is a single self-contained `.html` file. Download it, save it anywher
 
 ## Downloading the Editor
 
-1. Go to the [GitHub repository](https://github.com/ThaWizanator/supermarket-product-license-editor) *(update link as needed)*
+1. Go to the [GitHub repository](https://github.com/thawizanator/cpl-product-editor), or visit the [Live Page](https://thawizanator.github.io/cpl-product-editor/)
 2. Download the latest `index.html` from the **Releases** page, or click the file in the repository and use the **Download raw file** button
 3. Save it somewhere convenient — your mod's working folder or your desktop both work fine
 4. Open the file in Chrome or Edge
