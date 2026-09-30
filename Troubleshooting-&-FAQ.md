@@ -186,7 +186,7 @@ If a file is already open in the editor, clicking **⚡ Load JSON into Editor (r
 
 This was a bug in earlier versions where the visualizer skipped loading real data if it detected "all-zero" values (the product was freshly created or already had zero positions). It has been fixed — the visualizer now always loads the current saved values unconditionally when it opens.
 
-If you are on an older version of the editor, download the latest `index.html` from the [Releases](../../releases) page.
+If you are on an older version of the editor, download the latest `index.html` from the [Releases](https://github.com/thawizanator/cpl-product-editor/releases) page.
 
 ### I saved in the visualizer but the Grid Layout In Box fields still show old values
 
@@ -270,7 +270,7 @@ Clear your browser cache for the editor file, or do a hard reload (`Ctrl+Shift+R
 
 ### Where do I report a bug or request a feature?
 
-Open an issue on the [GitHub repository](../../issues). Include:
+Open an issue on the [GitHub repository](https://github.com/thawizanator/cpl-product-editor/issues). Include:
 - What you were trying to do
 - What happened instead
 - Your browser and version
