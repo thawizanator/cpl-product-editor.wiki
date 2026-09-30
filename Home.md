@@ -32,7 +32,7 @@ The editor covers the complete CPL schema end to end:
 
 ## Quick Start
 
-1. Download `index.html` from the [Releases](../../releases) page
+1. Download `index.html` from the [Releases](https://github.com/thawizanator/cpl-product-editor/releases) page
 2. Open it in Chrome or Edge
 3. Click **📁 Open File…** and select your `products.json`
 4. Edit, then click **💾 Save** to write changes directly back to the file
@@ -59,7 +59,7 @@ Created by **ThaWizanator** — originally built for personal use, now open to t
 
 Schema reference based on documentation from the **Custom Products Loader** mod authors. If you're a CPL mod author and would like to link to or reference this tool, you're welcome to do so — that's exactly why it's here.
 
-Licensed under the **Apache License 2.0** — you're free to use, modify, and redistribute this tool, with attribution. See [`LICENSE`](../../blob/main/LICENSE) for details.
+Licensed under the **Apache License 2.0** — you're free to use, modify, and redistribute this tool, with attribution. See [`LICENSE`](https://github.com/thawizanator/cpl-product-editor/blob/main/LICENSE) for details.
 
 ---
 
